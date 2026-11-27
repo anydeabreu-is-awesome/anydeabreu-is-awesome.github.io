@@ -65,6 +65,17 @@ nav a.cta{padding:13px 24px;background:var(--rosa);border-radius:999px;font-weig
 .hero .btn{padding:17px 24px;letter-spacing:.1em}
 .hero .btn-line{padding:16px 23px}
 .hero-img img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 22px 40px rgba(52,37,45,.18))}
+.hero-img img{position:relative;z-index:1}
+.h-halo{position:absolute;inset:-9%;border-radius:50%;background:radial-gradient(circle,rgba(234,209,213,.95) 0%,rgba(234,209,213,.45) 45%,rgba(248,244,239,0) 70%)}
+.h-orbit{position:absolute;inset:-5.5%;border-radius:50%;border:1px solid var(--oro);opacity:.55}
+.h-orbit::after{content:"";position:absolute;inset:4.5%;border-radius:50%;border:1px dashed var(--oro);opacity:.5}
+.h-star{position:absolute;z-index:2;fill:var(--oro);animation:h-float 6s ease-in-out infinite}
+.h-s1{width:30px;top:2%;right:4%}
+.h-s2{width:18px;bottom:9%;left:-3%;animation-delay:-2s;opacity:.85}
+.h-s3{width:12px;top:16%;left:2%;animation-delay:-4s;opacity:.7}
+@keyframes h-float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-8px) scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.h-star{animation:none}}
+@media (max-width:600px){.hero-img{max-width:82%}}
 .hero-logo{position:relative;flex:0 1 440px;width:100%;max-width:440px;aspect-ratio:1;margin:0 auto}
 .hero-logo .ring{position:absolute;inset:-20px;border:1px solid var(--oro);border-radius:50%;opacity:.7}
 .hero-logo .circle{position:absolute;inset:0}
@@ -263,6 +274,11 @@ footer nav{font-size:14px}
     </div>
   </div>
   <div class="hero-img">
+    <span class="h-halo" aria-hidden="true"></span>
+    <span class="h-orbit" aria-hidden="true"></span>
+    <svg class="h-star h-s1" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 1c1.2 8 6 12.8 15 15-9 2.2-13.8 7-15 15-1.2-8-6-12.8-15-15 9-2.2 13.8-7 15-15z"/></svg>
+    <svg class="h-star h-s2" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 1c1.2 8 6 12.8 15 15-9 2.2-13.8 7-15 15-1.2-8-6-12.8-15-15 9-2.2 13.8-7 15-15z"/></svg>
+    <svg class="h-star h-s3" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 1c1.2 8 6 12.8 15 15-9 2.2-13.8 7-15 15-1.2-8-6-12.8-15-15 9-2.2 13.8-7 15-15z"/></svg>
     <img src="portada-atenea.webp" alt="Logo de Atenea Studio grabado en una placa redonda de mármol rosa con borde dorado" width="900" height="900" fetchpriority="high">
   </div>
 </section>
