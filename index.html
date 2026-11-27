@@ -212,7 +212,8 @@ button{min-height:52px;padding:0 32px;border:1px solid var(--oro-d);border-radiu
 .tile{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px;text-align:center}
 .tile p{font-family:'Playfair Display',serif;font-size:30px;line-height:1.15}
 .tile-foto{background-size:cover;background-position:center;align-items:flex-start;justify-content:flex-end;padding:28px}
-.tile-foto p{font-style:italic;font-size:34px;text-align:left;color:#34252D;max-width:55%}
+.tile-foto p{font-style:italic;font-size:32px;line-height:1.15;text-align:left;color:#34252D;max-width:58%}
+.tile-foto small{text-align:left;max-width:60%;margin-top:-6px}
 .tile small{font-size:11px;font-weight:600;letter-spacing:.22em}
 
 /* contacto + footer */
@@ -449,17 +450,15 @@ footer nav{font-size:14px}
   <p class="eyebrow">EN INSTAGRAM</p>
   <h2 class="h2">La estrategia, aplicada cada semana.</h2>
   <div class="tiles">
-    <div class="tile" style="background:var(--rosa)">
-      <span aria-hidden="true" style="width:1px;height:36px;background:var(--tinta)"></span>
-      <p>No necesitas publicar más.</p>
+    <div class="tile tile-foto" style="background-image:url(foto-olivo.jpg)" role="img" aria-label="Rama de olivo dorada sobre papel marfil y tela rosa">
+      <p style="max-width:80%">No necesitas publicar más.</p>
       <small>NECESITAS TENER ALGO CLARO QUE DECIR.</small>
     </div>
     <div class="tile tile-foto" style="background-image:url(foto-columna.jpg)" role="img" aria-label="Capitel jónico de mármol con una rama de olivo y luz cálida">
       <p>Estrategia<br>con alma.</p>
     </div>
-    <div class="tile" style="background:var(--nude)">
-      <p style="font-size:28px;line-height:1.2">La creatividad sin dirección <em>es ruido bonito.</em></p>
-      <span aria-hidden="true" style="width:40px;height:1px;background:var(--oro-d)"></span>
+    <div class="tile tile-foto" style="background-image:url(foto-arco.jpg)" role="img" aria-label="Pared rosa con sombras de olivo junto a un arco de piedra con vista al mar al atardecer">
+      <p>La creatividad sin dirección <em>es ruido bonito.</em></p>
     </div>
   </div>
   <a class="btn btn-line" href="https://instagram.com/byatenea.studio" target="_blank" rel="noopener">Seguir @byatenea.studio</a>
