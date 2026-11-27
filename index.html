@@ -148,7 +148,11 @@ svg.i{fill:none;stroke:var(--oro-d);stroke-width:1.4;stroke-linecap:round;stroke
 .guia-ok.visible{display:block}
 
 .oro{color:#9A8636}
-.metodo-intro{max-width:640px;margin-bottom:48px}
+.metodo-top{display:flex;flex-wrap:wrap;align-items:center;gap:40px 72px;margin-bottom:56px}
+.metodo-txt{flex:1 1 460px;min-width:0}
+.metodo-foto{flex:0 1 340px;width:100%;max-width:340px;margin:0 auto;aspect-ratio:4/5;border-radius:999px 999px 0 0;overflow:hidden;border:1px solid var(--oro)}
+.metodo-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.metodo-intro{max-width:640px;margin-bottom:0}
 .metodo-intro p{font-size:17px;line-height:1.7;margin-bottom:12px}
 .card h3{line-height:1.2;font-size:24px}
 .card-nota{margin-top:18px;padding-top:16px;border-top:1px solid var(--oro);font-family:'Playfair Display',serif;font-style:italic;font-size:18px !important;line-height:1.45 !important;color:#9A8636}
@@ -279,11 +283,16 @@ footer nav{font-size:14px}
 </section>
 
 <section id="metodo" class="wrap sec">
-  <p class="eyebrow">ASÍ TRABAJO CONTIGO</p>
-  <h2 class="h2" style="margin-bottom:28px">Cada marca tiene una historia. <em class="oro">Mi trabajo es ayudarte a contar la tuya.</em></h2>
-  <div class="metodo-intro">
-    <p>No creo en publicar por publicar ni en utilizar la misma estrategia para todos los negocios.</p>
-    <p>Antes de crear contenido, quiero conocer tu marca, entender tus objetivos y descubrir qué la hace diferente.</p>
+  <div class="metodo-top">
+    <div class="metodo-txt">
+      <p class="eyebrow">ASÍ TRABAJO CONTIGO</p>
+      <h2 class="h2" style="margin-bottom:28px">Cada marca tiene una historia. <em class="oro">Mi trabajo es ayudarte a contar la tuya.</em></h2>
+      <div class="metodo-intro">
+        <p>No creo en publicar por publicar ni en utilizar la misma estrategia para todos los negocios.</p>
+        <p>Antes de crear contenido, quiero conocer tu marca, entender tus objetivos y descubrir qué la hace diferente.</p>
+      </div>
+    </div>
+    <div class="metodo-foto"><img src="foto-escritorio.jpg" alt="Escritorio de mármol con una libreta abierta, pluma dorada, café, flores secas y un busto clásico" width="900" height="1124" loading="lazy"></div>
   </div>
   <p class="sub-t" style="margin:0 0 24px">Así es como trabajaremos juntos</p>
   <div class="grid g250">
