@@ -183,6 +183,8 @@ svg.i{fill:none;stroke:var(--oro-d);stroke-width:1.4;stroke-linecap:round;stroke
 /* guía */
 .guia{background:var(--rosa);padding:clamp(64px,9vw,112px) var(--pad)}
 .guia-in{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:56px 80px}
+.guia-img{flex:0 1 440px;width:100%;max-width:440px;border-radius:6px;overflow:hidden;box-shadow:0 20px 50px rgba(52,37,45,.18)}
+.guia-img img{width:100%;height:auto;display:block}
 .cover{flex:0 1 300px;width:100%;max-width:300px;aspect-ratio:3/4;background:var(--marfil);border-radius:4px;padding:32px 28px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
 .cover .k{font-size:11px;font-weight:600;letter-spacing:.3em;color:var(--oro-d);margin-bottom:8px}
 .cover .t{font-family:'Playfair Display',serif;font-size:36px;line-height:1.05;margin-bottom:14px}
@@ -407,15 +409,7 @@ footer nav{font-size:14px}
 
 <section id="guia" class="guia">
   <div class="guia-in">
-    <div class="cover" aria-hidden="true">
-      <span class="circle" style="width:84px;height:84px"><img src="logo.png" alt=""></span>
-      <div>
-        <p class="k">LA GUÍA DE</p>
-        <p class="t">Marca Memorable</p>
-        <p class="s">Dirección · Voz · Ritmo · Resultados</p>
-      </div>
-      <p class="h">@BYATENEA.STUDIO</p>
-    </div>
+    <div class="guia-img"><img src="guia-portada.jpg" alt="La Guía de Marca Memorable de Atenea Studio sobre una tela rosa con una rama dorada y un café" width="900" height="900" loading="lazy"></div>
     <div class="guia-text">
       <p class="eyebrow" style="color:var(--tinta)">GUÍA GRATUITA</p>
       <h2>Todo lo que hago parte de aquí.</h2>
