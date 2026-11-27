@@ -208,6 +208,8 @@ button{min-height:52px;padding:0 32px;border:1px solid var(--oro-d);border-radiu
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:48px 0 40px}
 .tile{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px;text-align:center}
 .tile p{font-family:'Playfair Display',serif;font-size:30px;line-height:1.15}
+.tile-foto{background-size:cover;background-position:center;align-items:flex-start;justify-content:flex-end;padding:28px}
+.tile-foto p{font-style:italic;font-size:34px;text-align:left;color:#34252D;max-width:55%}
 .tile small{font-size:11px;font-weight:600;letter-spacing:.22em}
 
 /* contacto + footer */
@@ -449,8 +451,8 @@ footer nav{font-size:14px}
       <p>No necesitas publicar más.</p>
       <small>NECESITAS TENER ALGO CLARO QUE DECIR.</small>
     </div>
-    <div class="tile" style="background:#F0E8D5;border:1px solid var(--linea)">
-      <p style="font-style:italic;font-size:34px">Estrategia con alma.</p>
+    <div class="tile tile-foto" style="background-image:url(foto-columna.jpg)" role="img" aria-label="Capitel jónico de mármol con una rama de olivo y luz cálida">
+      <p>Estrategia<br>con alma.</p>
     </div>
     <div class="tile" style="background:var(--nude)">
       <p style="font-size:28px;line-height:1.2">La creatividad sin dirección <em>es ruido bonito.</em></p>
